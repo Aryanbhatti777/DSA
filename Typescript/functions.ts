@@ -23,6 +23,10 @@
 
 // }
 
+
+// never returns
+
+
 // function greetNothing(user: User): never {
 //     throw new Error(`Hello ${user.name}`)
 // }
@@ -33,8 +37,11 @@
 //     email: "l;sdjfds"
 // })
 
+
 // optional parameters
 // we cannot keep optional parameters at start. they will be at end always
+
+
 // function greetUser(name: string, age?: number): void {
 //   console.log(`Hello ${name}, and your age is ${age}`);
 //   if (age !== undefined) {
@@ -55,3 +62,13 @@
 // }
 
 // greetUserWithDefault("Aryan", 49)
+
+
+// Rest parameters
+
+// function sumAll(...nums: number[]): number{
+
+//     return nums.reduce((acc, curr) => acc + curr, 0);
+// }
+
+// console.log(sumAll(1, 2, 3));
